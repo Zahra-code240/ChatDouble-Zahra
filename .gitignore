@@ -1,0 +1,8 @@
+drafts
+ChatDouble
+*.json
+chatdouble-a03c6-firebase-adminsdk-fbsvc-de00f2fc52.json
+__pycache__
+.streamlit/secrets.toml
+venv/
+*.pyc
